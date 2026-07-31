@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drift Mind</string>
+    <string name="accessibility_service_description">Provides instant zero-latency detection of app launches to enforce digital wellbeing screen time limits set by the user.</string>
+</resources>
